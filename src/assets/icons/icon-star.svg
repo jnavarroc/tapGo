@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Star icon for scoring/favorites -->
+  <circle cx="32" cy="32" r="28" fill="#FFF8E0" stroke="#FFE5A0" stroke-width="2"/>
+  <polygon points="32,10 37,24 52,24 40,33 44,48 32,39 20,48 24,33 12,24 27,24" fill="#FFD060" stroke="#F0C040" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Shine -->
+  <polygon points="32,14 35,24 44,24 37,30 39,40 32,34" fill="#FFE890" opacity="0.5"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Spike obstacle: sharp triangle, cool purple/lavender -->
+  <!-- Shadow spike -->
+  <polygon points="36,6 52,58 20,58" fill="#C0A8E0" opacity="0.5"/>
+  <!-- Main spike -->
+  <polygon points="32,4 50,56 14,56" fill="#D4C0F0" stroke="#A88DC8" stroke-width="2"/>
+  <!-- Inner highlight -->
+  <polygon points="32,14 44,52 20,52" fill="#E4D8F8" opacity="0.6"/>
+  <!-- Angry expression -->
+  <line x1="25" y1="34" x2="29" y2="37" stroke="#7A5A9A" stroke-width="2" stroke-linecap="round"/>
+  <line x1="39" y1="34" x2="35" y2="37" stroke="#7A5A9A" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="28,43 32,40 36,43" fill="#7A5A9A"/>
+  <!-- Small crack lines -->
+  <line x1="22" y1="50" x2="26" y2="44" stroke="#A88DC8" stroke-width="1" opacity="0.6"/>
+  <line x1="42" y1="50" x2="38" y2="44" stroke="#A88DC8" stroke-width="1" opacity="0.6"/>
+</svg>

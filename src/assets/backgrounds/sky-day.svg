@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 800" width="400" height="800">
+  <!-- Sky cartoon background - daytime -->
+  <defs>
+    <linearGradient id="skyDay" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#B5D8FF;stop-opacity:1"/>
+      <stop offset="40%" style="stop-color:#D5E8FF;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#E8F5FF;stop-opacity:1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="400" height="800" fill="url(#skyDay)"/>
+
+  <!-- Clouds -->
+  <g opacity="0.8">
+    <!-- Cloud 1 -->
+    <ellipse cx="80" cy="120" rx="50" ry="25" fill="#FFFFFF"/>
+    <ellipse cx="110" cy="110" rx="40" ry="22" fill="#FFFFFF"/>
+    <ellipse cx="55" cy="115" rx="30" ry="18" fill="#FFFFFF"/>
+    <ellipse cx="90" cy="130" rx="45" ry="18" fill="#FFFFFF"/>
+  </g>
+
+  <g opacity="0.6">
+    <!-- Cloud 2 -->
+    <ellipse cx="300" cy="200" rx="55" ry="28" fill="#FFFFFF"/>
+    <ellipse cx="335" cy="190" rx="35" ry="20" fill="#FFFFFF"/>
+    <ellipse cx="275" cy="195" rx="30" ry="16" fill="#FFFFFF"/>
+    <ellipse cx="310" cy="210" rx="40" ry="16" fill="#FFFFFF"/>
+  </g>
+
+  <g opacity="0.5">
+    <!-- Cloud 3 -->
+    <ellipse cx="180" cy="350" rx="45" ry="20" fill="#FFFFFF"/>
+    <ellipse cx="210" cy="342" rx="35" ry="18" fill="#FFFFFF"/>
+    <ellipse cx="160" cy="345" rx="28" ry="15" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Sun -->
+  <circle cx="340" cy="60" r="35" fill="#FFE5A0" opacity="0.9"/>
+  <circle cx="340" cy="60" r="28" fill="#FFF0C0"/>
+
+  <!-- Sun rays -->
+  <g stroke="#FFE5A0" stroke-width="2" opacity="0.4">
+    <line x1="340" y1="15" x2="340" y2="5"/>
+    <line x1="365" y1="25" x2="375" y2="18"/>
+    <line x1="380" y1="50" x2="392" y2="48"/>
+    <line x1="375" y1="80" x2="385" y2="88"/>
+    <line x1="355" y1="95" x2="360" y2="105"/>
+    <line x1="325" y1="98" x2="322" y2="108"/>
+    <line x1="305" y1="82" x2="295" y2="90"/>
+    <line x1="298" y1="55" x2="288" y2="52"/>
+    <line x1="305" y1="30" x2="296" y2="22"/>
+    <line x1="325" y1="20" x2="322" y2="10"/>
+  </g>
+
+  <!-- Distant hills -->
+  <path d="M0,650 Q50,600 120,630 Q200,590 280,620 Q340,600 400,640 L400,800 L0,800 Z" fill="#C5E8D0" opacity="0.5"/>
+  <path d="M0,700 Q80,660 160,690 Q250,650 320,680 Q370,665 400,700 L400,800 L0,800 Z" fill="#B5D8C0" opacity="0.6"/>
+
+  <!-- Ground -->
+  <rect x="0" y="740" width="400" height="60" fill="#A0D8B0" opacity="0.4"/>
+</svg>

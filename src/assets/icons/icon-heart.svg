@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Heart/life icon -->
+  <circle cx="32" cy="32" r="28" fill="#FFE8E8" stroke="#FFD0D0" stroke-width="2"/>
+  <path d="M32,50 C32,50 10,36 10,22 C10,14 16,10 22,10 C26,10 30,12 32,16 C34,12 38,10 42,10 C48,10 54,14 54,22 C54,36 32,50 32,50 Z" fill="#FF8A8A" stroke="#FF6A6A" stroke-width="1.5"/>
+  <!-- Shine -->
+  <ellipse cx="22" cy="20" rx="5" ry="4" fill="#FFB0B0" opacity="0.6" transform="rotate(-20 22 20)"/>
+</svg>

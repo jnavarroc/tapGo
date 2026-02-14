@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 800" width="400" height="800">
+  <!-- Menu screen background - soft pastel gradient with decorations -->
+  <defs>
+    <linearGradient id="menuBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD5E0;stop-opacity:1"/>
+      <stop offset="30%" style="stop-color:#E8D5F5;stop-opacity:1"/>
+      <stop offset="60%" style="stop-color:#D5E8FF;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#D5F0E0;stop-opacity:1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="800" fill="url(#menuBg)"/>
+
+  <!-- Decorative circles (bokeh effect) -->
+  <circle cx="50" cy="100" r="40" fill="#FFFFFF" opacity="0.15"/>
+  <circle cx="350" cy="180" r="55" fill="#FFFFFF" opacity="0.1"/>
+  <circle cx="100" cy="350" r="30" fill="#FFFFFF" opacity="0.12"/>
+  <circle cx="320" cy="450" r="45" fill="#FFFFFF" opacity="0.08"/>
+  <circle cx="60" cy="600" r="35" fill="#FFFFFF" opacity="0.1"/>
+  <circle cx="340" cy="700" r="50" fill="#FFFFFF" opacity="0.12"/>
+  <circle cx="200" cy="200" r="25" fill="#FFFFFF" opacity="0.08"/>
+  <circle cx="180" cy="550" r="38" fill="#FFFFFF" opacity="0.1"/>
+
+  <!-- Soft floating shapes -->
+  <ellipse cx="300" cy="80" rx="20" ry="12" fill="#FFB5C8" opacity="0.2" transform="rotate(15 300 80)"/>
+  <ellipse cx="80" cy="250" rx="18" ry="10" fill="#B5D8FF" opacity="0.2" transform="rotate(-10 80 250)"/>
+  <ellipse cx="350" cy="550" rx="22" ry="14" fill="#D5F0E0" opacity="0.2" transform="rotate(20 350 550)"/>
+
+  <!-- Small stars scattered -->
+  <g fill="#FFE5A0" opacity="0.3">
+    <polygon points="380,50 382,56 388,56 383,60 385,66 380,62 375,66 377,60 372,56 378,56"/>
+    <polygon points="30,500 32,506 38,506 33,510 35,516 30,512 25,516 27,510 22,506 28,506"/>
+    <polygon points="200,700 202,706 208,706 203,710 205,716 200,712 195,716 197,710 192,706 198,706"/>
+  </g>
+</svg>

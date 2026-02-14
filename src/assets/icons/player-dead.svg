@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Player hit/dead: dizzy eyes, sad expression -->
+  <ellipse cx="32" cy="38" rx="18" ry="19" fill="#FFB5A0" stroke="#FF9A7B" stroke-width="2"/>
+  <ellipse cx="32" cy="35" rx="14" ry="14" fill="#FFCBB5" opacity="0.5"/>
+  <!-- Dizzy eyes (X marks) -->
+  <g stroke="#4A4A4A" stroke-width="2.5" stroke-linecap="round">
+    <line x1="22" y1="28" x2="28" y2="34"/>
+    <line x1="28" y1="28" x2="22" y2="34"/>
+    <line x1="36" y1="28" x2="42" y2="34"/>
+    <line x1="42" y1="28" x2="36" y2="34"/>
+  </g>
+  <!-- Sad mouth -->
+  <path d="M26 44 Q32 39 38 44" fill="none" stroke="#FF7B6B" stroke-width="2" stroke-linecap="round"/>
+  <!-- Stars around head -->
+  <polygon points="12,18 13.5,22 17,22 14,25 15.5,29 12,26 8.5,29 10,25 7,22 10.5,22" fill="#FFE5A0" opacity="0.8"/>
+  <polygon points="52,18 53.5,22 57,22 54,25 55.5,29 52,26 48.5,29 50,25 47,22 50.5,22" fill="#FFE5A0" opacity="0.8"/>
+  <polygon points="32,8 33.2,11 36,11 34,13 35,16 32,14 29,16 30,13 28,11 30.8,11" fill="#FFE5A0" opacity="0.8"/>
+  <!-- Small feet (limp) -->
+  <ellipse cx="24" cy="56" rx="6" ry="3" fill="#FF9A7B" transform="rotate(15 24 56)"/>
+  <ellipse cx="40" cy="56" rx="6" ry="3" fill="#FF9A7B" transform="rotate(-15 40 56)"/>
+</svg>

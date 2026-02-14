@@ -1,0 +1,4 @@
+# Backend files to exclude from version control
+config/.env.php
+*.log
+.DS_Store

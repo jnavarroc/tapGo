@@ -1,0 +1,81 @@
+# ============================================================
+# TapGo — Docker Compose (backend local development)
+# ============================================================
+# Usage:
+#   docker compose up -d          # Start services
+#   docker compose down           # Stop services
+#   docker compose logs -f api    # View API logs
+#   docker compose exec api bash  # Shell into API container
+# ============================================================
+
+services:
+  # ── MySQL 8 ──────────────────────────────────────────────────
+  db:
+    image: mysql:8.0
+    container_name: tapgo-db
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: tapgo_root_2026
+      MYSQL_DATABASE: tapgo
+      MYSQL_USER: tapgo_user
+      MYSQL_PASSWORD: tapgo_dev_password
+    ports:
+      - "3306:3306"
+    volumes:
+      - tapgo_mysql_data:/var/lib/mysql
+      - ./backend/db/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-u", "tapgo_user", "-ptapgo_dev_password"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+    networks:
+      - tapgo-net
+
+  # ── PHP + Apache API ─────────────────────────────────────────
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: tapgo-api
+    restart: unless-stopped
+    ports:
+      - "8000:80"
+    volumes:
+      # Mount backend source for live editing (dev only)
+      - ./backend:/var/www/html
+      # Override config with dev version
+      - ./docker/.env.dev.php:/var/www/html/config/.env.php:ro
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - tapgo-net
+
+  # ── phpMyAdmin (optional, for DB inspection) ─────────────────
+  phpmyadmin:
+    image: phpmyadmin:5
+    container_name: tapgo-pma
+    restart: unless-stopped
+    environment:
+      PMA_HOST: db
+      PMA_USER: tapgo_user
+      PMA_PASSWORD: tapgo_dev_password
+      UPLOAD_LIMIT: 64M
+    ports:
+      - "8080:80"
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - tapgo-net
+    profiles:
+      - tools
+
+volumes:
+  tapgo_mysql_data:
+
+networks:
+  tapgo-net:
+    driver: bridge

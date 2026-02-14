@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Saw blade obstacle: circular with teeth, cool blue-grey -->
+  <circle cx="32" cy="32" r="22" fill="#B0C4D8" stroke="#8AA0B8" stroke-width="2"/>
+  <!-- Inner circle -->
+  <circle cx="32" cy="32" r="10" fill="#D0DCE8" stroke="#8AA0B8" stroke-width="1.5"/>
+  <!-- Center hole -->
+  <circle cx="32" cy="32" r="4" fill="#8AA0B8"/>
+  <!-- Teeth (8 triangular teeth around edge) -->
+  <polygon points="32,6 28,14 36,14" fill="#8AA0B8"/>
+  <polygon points="50,14 44,20 48,26" fill="#8AA0B8"/>
+  <polygon points="58,32 50,28 50,36" fill="#8AA0B8"/>
+  <polygon points="50,50 44,44 48,38" fill="#8AA0B8"/>
+  <polygon points="32,58 28,50 36,50" fill="#8AA0B8"/>
+  <polygon points="14,50 20,44 16,38" fill="#8AA0B8"/>
+  <polygon points="6,32 14,28 14,36" fill="#8AA0B8"/>
+  <polygon points="14,14 20,20 16,26" fill="#8AA0B8"/>
+</svg>

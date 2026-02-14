@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- TapGo App Logo -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD5E0;stop-opacity:1"/>
+      <stop offset="50%" style="stop-color:#D5E8FF;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#D5F0E0;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FF8FAA;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#7AA8D8;stop-opacity:1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background rounded square -->
+  <rect x="8" y="8" width="240" height="240" rx="48" fill="url(#bgGrad)" stroke="#E0D0E8" stroke-width="3"/>
+
+  <!-- Player character (centered, smaller version) -->
+  <ellipse cx="128" cy="100" rx="40" ry="44" fill="#FFB5A0" stroke="#FF9A7B" stroke-width="3"/>
+  <ellipse cx="128" cy="93" rx="32" ry="34" fill="#FFCBB5" opacity="0.5"/>
+  <!-- Eyes -->
+  <ellipse cx="114" cy="88" rx="7" ry="8.5" fill="#FFFFFF"/>
+  <ellipse cx="142" cy="88" rx="7" ry="8.5" fill="#FFFFFF"/>
+  <circle cx="116" cy="87" r="4" fill="#4A4A4A"/>
+  <circle cx="144" cy="87" r="4" fill="#4A4A4A"/>
+  <circle cx="117.5" cy="85.5" r="1.5" fill="#FFFFFF"/>
+  <circle cx="145.5" cy="85.5" r="1.5" fill="#FFFFFF"/>
+  <!-- Happy mouth -->
+  <path d="M116 106 Q128 116 140 106" fill="none" stroke="#FF7B6B" stroke-width="3" stroke-linecap="round"/>
+  <!-- Cheek blush -->
+  <ellipse cx="104" cy="102" rx="7" ry="4" fill="#FF9A9A" opacity="0.5"/>
+  <ellipse cx="152" cy="102" rx="7" ry="4" fill="#FF9A9A" opacity="0.5"/>
+  <!-- Arms waving -->
+  <ellipse cx="78" cy="82" rx="10" ry="8" fill="#FFB5A0" stroke="#FF9A7B" stroke-width="2" transform="rotate(-25 78 82)"/>
+  <ellipse cx="178" cy="82" rx="10" ry="8" fill="#FFB5A0" stroke="#FF9A7B" stroke-width="2" transform="rotate(25 178 82)"/>
+
+  <!-- Tap circles (decorative) -->
+  <circle cx="68" cy="150" r="12" fill="none" stroke="#FFB5C8" stroke-width="2" opacity="0.7"/>
+  <circle cx="68" cy="150" r="20" fill="none" stroke="#FFB5C8" stroke-width="1.5" opacity="0.4"/>
+  <circle cx="68" cy="150" r="28" fill="none" stroke="#FFB5C8" stroke-width="1" opacity="0.2"/>
+
+  <!-- Finger tap indicator -->
+  <ellipse cx="68" cy="148" rx="6" ry="8" fill="#FFD0D8" stroke="#FFB5C8" stroke-width="1.5" transform="rotate(-10 68 148)"/>
+
+  <!-- "TapGo" text -->
+  <text x="128" y="200" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="52" fill="url(#textGrad)" letter-spacing="2">
+    TapGo
+  </text>
+  <!-- Subtitle -->
+  <text x="128" y="224" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="16" fill="#B0A0C0" letter-spacing="4">
+    TAP &amp; GO!
+  </text>
+
+  <!-- Decorative stars -->
+  <polygon points="188,60 190,66 196,66 191,70 193,76 188,72 183,76 185,70 180,66 186,66" fill="#FFE5A0" opacity="0.8"/>
+  <polygon points="210,100 211.5,104 215,104 212,107 213.5,111 210,108 206.5,111 208,107 205,104 208.5,104" fill="#FFE5A0" opacity="0.6"/>
+  <polygon points="50,60 51.5,64 55,64 52,67 53.5,71 50,68 46.5,71 48,67 45,64 48.5,64" fill="#B5D8FF" opacity="0.6"/>
+</svg>

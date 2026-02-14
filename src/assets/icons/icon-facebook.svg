@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- Facebook "f" icon (simplified, pastel-styled) -->
+  <rect x="2" y="2" width="44" height="44" rx="8" fill="#B5C8FF" stroke="#95A8E0" stroke-width="1.5"/>
+  <path d="M27,46 L27,28 L33,28 L34,22 L27,22 L27,18 C27,16 28,15 30,15 L34,15 L34,9 C34,9 31,9 29,9 C24.5,9 22,11.5 22,17 L22,22 L17,22 L17,28 L22,28 L22,46 Z" fill="#FFFFFF"/>
+</svg>

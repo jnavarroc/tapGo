@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Trophy icon for leaderboard -->
+  <!-- Cup body -->
+  <path d="M18,18 L18,34 C18,42 24,48 32,48 C40,48 46,42 46,34 L46,18 Z" fill="#FFE5A0" stroke="#F0C860" stroke-width="2"/>
+  <!-- Cup shine -->
+  <path d="M22,20 L22,32 C22,38 26,42 32,42" fill="none" stroke="#FFF5D0" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+  <!-- Left handle -->
+  <path d="M18,22 C10,22 8,30 14,34 L18,34" fill="none" stroke="#F0C860" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Right handle -->
+  <path d="M46,22 C54,22 56,30 50,34 L46,34" fill="none" stroke="#F0C860" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Base -->
+  <rect x="26" y="48" width="12" height="4" rx="1" fill="#F0C860"/>
+  <rect x="22" y="52" width="20" height="4" rx="2" fill="#F0C860" stroke="#E0B850" stroke-width="1"/>
+  <!-- Star on cup -->
+  <polygon points="32,26 34,31 39,31 35,34 36.5,39 32,36 27.5,39 29,34 25,31 30,31" fill="#FFF5D0"/>
+</svg>

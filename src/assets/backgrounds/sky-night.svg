@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 800" width="400" height="800">
+  <!-- Sky cartoon background - night -->
+  <defs>
+    <linearGradient id="skyNight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1A1A3E;stop-opacity:1"/>
+      <stop offset="40%" style="stop-color:#2A2A5E;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#3A3A7E;stop-opacity:1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="800" fill="url(#skyNight)"/>
+
+  <!-- Moon -->
+  <circle cx="320" cy="100" r="35" fill="#F0E8D0"/>
+  <circle cx="330" cy="90" r="30" fill="#1A1A3E" opacity="0.8"/>
+  <!-- Moon glow -->
+  <circle cx="320" cy="100" r="50" fill="#F0E8D0" opacity="0.08"/>
+
+  <!-- Stars -->
+  <g fill="#FFFFFF">
+    <circle cx="50" cy="60" r="1.5" opacity="0.9"/>
+    <circle cx="120" cy="30" r="1" opacity="0.7"/>
+    <circle cx="180" cy="80" r="1.5" opacity="0.8"/>
+    <circle cx="250" cy="50" r="1" opacity="0.6"/>
+    <circle cx="380" cy="40" r="1.5" opacity="0.9"/>
+    <circle cx="30" cy="150" r="1" opacity="0.5"/>
+    <circle cx="100" cy="180" r="1.5" opacity="0.8"/>
+    <circle cx="220" cy="140" r="1" opacity="0.7"/>
+    <circle cx="350" cy="170" r="1.5" opacity="0.6"/>
+    <circle cx="160" cy="220" r="1" opacity="0.8"/>
+    <circle cx="70" cy="280" r="1.5" opacity="0.5"/>
+    <circle cx="300" cy="250" r="1" opacity="0.7"/>
+    <circle cx="380" cy="300" r="1.5" opacity="0.6"/>
+    <circle cx="40" cy="350" r="1" opacity="0.8"/>
+    <circle cx="200" cy="320" r="1.5" opacity="0.5"/>
+    <circle cx="280" cy="380" r="1" opacity="0.7"/>
+    <circle cx="130" cy="400" r="1.5" opacity="0.6"/>
+    <circle cx="360" cy="430" r="1" opacity="0.8"/>
+  </g>
+
+  <!-- Twinkling stars (larger) -->
+  <g fill="#FFE8C0" opacity="0.9">
+    <polygon points="90,100 92,96 94,100 92,104" />
+    <polygon points="90,100 86,98 90,100 94,98" />
+    <polygon points="270,160 272,156 274,160 272,164" />
+    <polygon points="270,160 266,158 270,160 274,158" />
+    <polygon points="150,300 152,296 154,300 152,304" />
+    <polygon points="150,300 146,298 150,300 154,298" />
+  </g>
+
+  <!-- Night clouds (dark, subtle) -->
+  <g opacity="0.2">
+    <ellipse cx="100" cy="450" rx="55" ry="22" fill="#5050A0"/>
+    <ellipse cx="130" cy="442" rx="40" ry="18" fill="#5050A0"/>
+    <ellipse cx="300" cy="500" rx="50" ry="20" fill="#5050A0"/>
+    <ellipse cx="335" cy="492" rx="35" ry="16" fill="#5050A0"/>
+  </g>
+
+  <!-- Dark hills -->
+  <path d="M0,650 Q60,610 140,640 Q220,600 300,630 Q360,610 400,650 L400,800 L0,800 Z" fill="#2A2A50" opacity="0.6"/>
+  <path d="M0,700 Q90,670 180,695 Q260,660 340,685 Q380,670 400,700 L400,800 L0,800 Z" fill="#202048" opacity="0.7"/>
+
+  <rect x="0" y="740" width="400" height="60" fill="#1A1A40" opacity="0.5"/>
+</svg>
