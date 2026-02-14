@@ -284,8 +284,6 @@ php backend/tests/run_tests.php
 
 Desarrollado por **Javier Navarro** ([@jnavarroc](https://github.com/jnavarroc)).
 
-Creado con la asistencia de **GitHub Copilot** (Claude) para la generación de código, assets y tests.
-
 ## 🤝 Contribución
 
 ¡Las contribuciones son bienvenidas! Para contribuir:
